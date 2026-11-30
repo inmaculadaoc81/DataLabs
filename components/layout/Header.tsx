@@ -37,8 +37,9 @@ export default function Header() {
     <header className={`nv-cabecera ${tono || (abierto ? "nv-cabecera-media" : "")}`}>
       <div className="nv-cabecera-fila">
         <Link href="/" className="flex items-center gap-2.5" onClick={() => setAbierto(false)}>
-          <Marca />
-          <span className="text-[19px] tracking-[0.02em]">{MARCA}</span>
+          <Marca size={38} className="nv-logo" />
+          <span className="nv-nombre text-[21px] font-bold tracking-[-0.02em]">{MARCA}</span>
+          <span className="nv-lema">Somos parte del<b>Grupo N8nLabs</b></span>
         </Link>
         <nav className="nv-menu">
           {ENLACES.map((l) => <Link key={l.href} href={l.href}>{l.label}</Link>)}

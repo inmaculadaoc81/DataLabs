@@ -22,8 +22,11 @@ export default function Footer() {
       <div className="mx-auto max-w-[1320px] px-5">
         <div className="grid gap-10 pt-16 pb-8 md:grid-cols-[1.2fr_2fr]">
           <div className="flex items-start gap-2.5">
-            <Marca size={28} />
-            <span className="text-[21px] text-white">{MARCA}</span>
+            <Marca size={44} />
+            <span className="flex flex-col">
+              <span className="text-[24px] leading-tight font-bold tracking-[-0.02em] text-white">{MARCA}</span>
+              <span className="text-[12.5px] text-white/70">Somos parte del <b className="font-semibold text-white">Grupo N8nLabs</b></span>
+            </span>
           </div>
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
             {col("Soluciones", [["Resumen", "/#servicios"], ["Casos de uso", "/#casos"], ["Cómo funciona", "/#como-funciona"]])}

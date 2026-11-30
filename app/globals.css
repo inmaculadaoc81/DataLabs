@@ -202,3 +202,12 @@ body:not(:has(#inicio)) .nv-cabecera { background: rgba(255,250,249,.97); color:
 .nv-articulo th, .nv-articulo td { border: 1px solid #f0dcd8; padding: 8px 12px; text-align: left; }
 .nv-articulo img { max-width: 100%; border-radius: 14px; }
 .nv-articulo blockquote { border-left: 3px solid #d51f10; padding-left: 16px; color: #7c6664; }
+
+/* ── logo: blanco sobre la portada, rojo sobre fondo claro ── */
+.nv-logo { flex-shrink: 0; color: #fff; }
+.nv-cabecera-clara .nv-logo, body:not(:has(#inicio)) .nv-logo { color: #d51f10; }
+.nv-lema { display: none; margin-left: 4px; border-left: 1px solid; border-color: color-mix(in srgb, currentColor 30%, transparent); padding-left: 13px; font-size: 11px; line-height: 1.3; opacity: .88; }
+.nv-lema b { display: block; font-weight: 700; }
+@media (min-width: 1240px) { .nv-lema { display: block; } }
+@media (max-width: 374px) { .nv-logo { width: 32px; height: 30px; } }
+@media (max-width: 374px) { .nv-cabecera-fila { margin-inline: 8px; padding: 0 6px 0 8px; gap: 4px; } .nv-nombre { font-size: 17.5px; } .nv-boton-cabecera { padding: 0 11px; gap: 5px; } .nv-boton-menu { height: 38px; width: 38px; } .nv-cabecera-fila > a { gap: 7px; } .nv-cabecera-fila > div:last-child { gap: 5px; } }
