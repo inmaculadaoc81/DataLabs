@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://automatizaciondatosestructurados.com/sitemap.xml
