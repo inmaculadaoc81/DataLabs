@@ -6,7 +6,7 @@ export const revalidate = 600;
 
 export const metadata: Metadata = {
   title: "Blog de automatización y datos para empresas | DataLabs",
-  description: "Guías claras sobre automatización y datos en la empresa: limpieza y validación, duplicados, integración entre sistemas, migraciones e informes. DataLabs, Madrid y toda España.",
+  description: "Guías claras sobre automatización y datos: limpieza y validación, duplicados, integración entre sistemas y migraciones. DataLabs, Madrid y toda España.",
   alternates: { canonical: "/blog" },
 };
 
