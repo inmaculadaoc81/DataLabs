@@ -28,7 +28,7 @@ export default function Hero() {
             {FRASES.map((f, i) => <strong key={f} style={{ animationDelay: `${i * 3}s` }}>{f}</strong>)}
           </span>
         </div>
-        <h1 className="nv-titular">Tu equipo no necesita más tareas. <span>Necesita fluidez.</span></h1>
+        <h1 className="nv-titular">Automatización de datos estructurados: <span>menos tareas, más fluidez.</span></h1>
         <p className="nv-sub">Convertimos las tareas que se repiten cada día en flujos claros, conectados y fáciles de seguir.</p>
         <Link href="#agendar" className="nv-pildora">Agendar una cita gratuita</Link>
         <a href={MAPA} target="_blank" rel="noopener noreferrer" className="nv-direccion">
