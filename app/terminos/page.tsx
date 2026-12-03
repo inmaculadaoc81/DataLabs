@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Términos y Condiciones | DataLabs",
-  description: "Términos y condiciones de uso de los servicios de DataLabs.",
+  description: "Términos y condiciones de uso de los servicios de DataLabs: contratación, responsabilidades, propiedad intelectual y contacto.",
 };
 
 export default function Terminos() {
