@@ -60,7 +60,7 @@ export default function Home() {
           <div className="space-y-4">
             <div id="ubicacion" className="nv-tarjeta p-6 md:p-8">
               <ul className="nv-datos">
-                  <li><a href={WA} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 hover:text-[#d51f10]"><span className="nv-icono"><MessageCircle size={18} /></span>WhatsApp · +34 623 201 011</a></li>
+                  <li><a href={WA} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 hover:text-[#d51f10]"><span className="nv-icono"><MessageCircle size={18} /></span>WhatsApp · +34 696 66 05 98</a></li>
                   <li><a href="tel:+34623201011" className="flex items-center gap-3 hover:text-[#d51f10]"><span className="nv-icono"><Phone size={18} /></span>Atención telefónica 24 h · 365 días</a></li>
                   <li><a href="tel:+34910054012" className="flex items-center gap-3 hover:text-[#d51f10]"><span className="nv-icono"><Phone size={18} /></span>Teléfono · +34 910 05 40 12</a></li>
                   <li className="flex items-center gap-3"><span className="nv-icono"><Clock size={18} /></span>Lunes a viernes · 09:30–18:00</li>

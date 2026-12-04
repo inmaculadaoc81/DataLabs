@@ -5,7 +5,7 @@ import Orbe from "./Orbe";
 
 type Dato = { icono: typeof Star; texto: string; href?: string; externo?: boolean; ancho?: boolean };
 const CONTACTO: Dato[] = [
-  { icono: MessageCircle, texto: "+34 623 201 011 (WhatsApp)", href: WA, externo: true },
+  { icono: MessageCircle, texto: "+34 696 66 05 98 (WhatsApp)", href: WA, externo: true },
   { icono: Phone, texto: "Atención 24 h · 365 días", href: "tel:+34623201011" },
   { icono: Phone, texto: "+34 910 05 40 12", href: "tel:+34910054012" },
   { icono: Clock, texto: "Lunes a viernes · 09:30–18:00" },

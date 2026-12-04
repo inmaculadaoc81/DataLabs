@@ -4,7 +4,7 @@ export const SITE_URL = "https://automatizaciondatosestructurados.com";
 export const SITE_TITLE = `${MARCA} | Automatización de flujos de trabajo y datos`;
 export const SITE_DESCRIPTION = "Automatizamos flujos de trabajo y datos para que tu equipo deje de repetir tareas y conecte sus herramientas. DataLabs, Madrid y toda España.";
 
-export const WA = `https://api.whatsapp.com/send?phone=34623201011&text=${encodeURIComponent(`Hola, ${MARCA}. Quiero automatizar un proceso.`)}`;
+export const WA = `https://api.whatsapp.com/send?phone=34696660598&text=${encodeURIComponent(`Hola, ${MARCA}. Quiero automatizar un proceso.`)}`;
 export const RESENAS = "https://maps.app.goo.gl/PrSmQPWtxDjcyWbo9";
 export const MAPA = "https://maps.google.com/?q=Calle+Blasco+de+Garay+63+Chamberí+Madrid";
 export const CORREO = "soporte@automatizacionesn8n.com";
