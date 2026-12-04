@@ -41,7 +41,7 @@ export default function Footer() {
             <a href="https://www.instagram.com/n8n.labs/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><Ig /></a>
             <a href="https://www.facebook.com/profile.php?id=61560356115236" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><Fb /></a>
             <a href="https://www.youtube.com/@n8nlabs_madrid" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><Yt /></a>
-            <a href="https://www.tiktok.com/@n8nlabs" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><Tt /></a>
+            <a href="https://www.tiktok.com/@kelatos.lab" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><Tt /></a>
             <a href="https://x.com/N8nLabs" target="_blank" rel="noopener noreferrer" aria-label="X"><X /></a>
           </div>
         </div>
