@@ -1,6 +1,6 @@
 import { MapPin, Clock, Phone, MessageCircle, Star } from "lucide-react";
 import { MAPA, WA, RESENAS } from "@/lib/site";
-import Reserva from "@/components/Reserva";
+import FormularioPortada from "@/components/FormularioPortada";
 import Orbe from "./Orbe";
 
 type Dato = { icono: typeof Star; texto: string; href?: string; externo?: boolean; ancho?: boolean };
@@ -25,7 +25,7 @@ export default function Hero() {
             <span className="sr-only">Automatización de datos estructurados: </span>
             Menos tareas,<span>más fluidez.</span>
           </h1>
-          <p className="nv-sub">Reserva una llamada gratuita de 30 minutos y vemos qué proceso puedes automatizar.</p>
+          <p className="nv-sub">Escríbenos o reserva una llamada gratuita de 30 minutos y vemos qué proceso puedes automatizar.</p>
           <ul className="nv-hdatos">
             {CONTACTO.map((c) => {
               const Icono = c.icono;
@@ -42,7 +42,7 @@ export default function Hero() {
         </div>
 
         <div id="agendar-hero" className="nv-cristal">
-          <Reserva oscuro />
+          <FormularioPortada cita="#agendar" privacidad="/politica-de-privacidad" />
         </div>
       </div>
     </section>
